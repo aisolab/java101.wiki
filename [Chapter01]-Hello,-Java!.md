@@ -1,4 +1,5 @@
-### Java
+{:toc}
+# Java
 #### 특징
 - `Java`는 처음부터 `OOP (Object Oriented Programming)`을 지원하는 language로 만들어졌다.  
   - `function`은 존재하지 않는다. 모두 `method` (`class`안에 정의된 `function`)
