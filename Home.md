@@ -5,3 +5,4 @@ Welcome to the java101 wiki!
 - Chpater02. 변수와 연산
     1. [변수](https://github.com/aisolab/java101/wiki/02-1.-%EB%B3%80%EC%88%98)
     2. [자료형](https://github.com/aisolab/java101/wiki/02-2.-%EC%9E%90%EB%A3%8C%ED%98%95)
+    3. [연산자](https://github.com/aisolab/java101/wiki/02-3.-%EC%97%B0%EC%82%B0%EC%9E%90)
