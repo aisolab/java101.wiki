@@ -1,6 +1,5 @@
-# Chapter01. Hello, Java!
-## Java
-### 특징
+# Java
+## 특징
 - `Java`는 처음부터 `OOP (Object Oriented Programming)`을 지원하는 language로 만들어졌다.  
   - `function`은 존재하지 않는다. 모두 `method` (`class`안에 정의된 `function`)
   
@@ -9,7 +8,7 @@
   - `JVM (Java Virtual Machine)`, `JRE (Java Runtime Environment)`, `JDK (Java Development Kit)`의 차이는 아래의 링크를 참고
     	- [JVM, JRE, JDK의 차이](https://wikidocs.net/257)
   
-### 예제분석
+## 예제분석
 ```Java
 public class HelloWorld {
     public static void main(String[] args){
