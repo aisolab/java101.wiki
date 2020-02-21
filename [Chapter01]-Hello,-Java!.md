@@ -1,4 +1,3 @@
-{:toc}
 ### Java
 #### 특징
 - `Java`는 처음부터 `OOP (Object Oriented Programming)`을 지원하는 language로 만들어졌다.  
