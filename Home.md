@@ -8,7 +8,7 @@ Welcome to the java101 wiki!
     3. [연산자](https://github.com/aisolab/java101/wiki/02-3.-%EC%97%B0%EC%82%B0%EC%9E%90)
     4. [형 변환](https://github.com/aisolab/java101/wiki/02-4.-%ED%98%95-%EB%B3%80%ED%99%98)
 - Chapter03. 조건문과 반복문
-    1. [if, else if, else]()
+    1. [if, else if, else](https://github.com/aisolab/java101/wiki/03-1.-if,-else-if,-else)
     2. [switch]()
     3. [while]()
     4. [for]()
