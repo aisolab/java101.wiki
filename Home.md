@@ -11,4 +11,4 @@ Welcome to the java101 wiki!
     1. [if, else if, else](https://github.com/aisolab/java101/wiki/03-1.-if,-else-if,-else)
     2. [switch](https://github.com/aisolab/java101/wiki/03-2.-switch)
     3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
-    4. [for]()
+    4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
