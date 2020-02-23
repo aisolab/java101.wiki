@@ -10,5 +10,5 @@ Welcome to the java101 wiki!
 - Chapter03. 조건문과 반복문
     1. [if, else if, else](https://github.com/aisolab/java101/wiki/03-1.-if,-else-if,-else)
     2. [switch](https://github.com/aisolab/java101/wiki/03-2.-switch)
-    3. [while]()
+    3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
     4. [for]()
