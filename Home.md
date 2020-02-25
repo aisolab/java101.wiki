@@ -13,5 +13,5 @@ Welcome to the java101 wiki!
     3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
     4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
 - Chapter04. 배열
-    1. [Array]()
+    1. [Array](https://github.com/aisolab/java101/wiki/04-1.-Array)
     2. [Multi Array]()
