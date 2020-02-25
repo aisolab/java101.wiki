@@ -12,3 +12,6 @@ Welcome to the java101 wiki!
     2. [switch](https://github.com/aisolab/java101/wiki/03-2.-switch)
     3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
     4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
+- Chapter04. 배열
+    1. [Array]()
+    2. [Multi Array]()
