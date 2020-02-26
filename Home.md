@@ -13,9 +13,9 @@ Welcome to the java101 wiki!
     3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
     4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
 - Chapter04. 배열
-    1. [Array](https://github.com/aisolab/java101/wiki/04-1.-Array)
-    2. [Multi Array](https://github.com/aisolab/java101/wiki/04-2.-Multi-Array)
+    1. [배열](https://github.com/aisolab/java101/wiki/04-1.-Array)
+    2. [다중 배열](https://github.com/aisolab/java101/wiki/04-2.-Multi-Array)
 - Chapter05. 객체 만들기
-    1. [class]()
-    2. [method]()
-    3. [instance]()
+    1. [클래스]()
+    2. [메소드]()
+    3. [인스턴스]()
