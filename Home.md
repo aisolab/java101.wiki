@@ -16,6 +16,6 @@ Welcome to the java101 wiki!
     1. [배열](https://github.com/aisolab/java101/wiki/04-1.-Array)
     2. [다중 배열](https://github.com/aisolab/java101/wiki/04-2.-Multi-Array)
 - Chapter05. 객체 만들기
-    1. [클래스](https://github.com/aisolab/java101/wiki/05-1.-class)
+    1. [클래스](https://github.com/aisolab/java101/wiki/05-1.-%ED%81%B4%EB%9E%98%EC%8A%A4)
     2. [메소드]()
     3. [인스턴스]()
