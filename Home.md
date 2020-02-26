@@ -13,7 +13,7 @@ Welcome to the java101 wiki!
     3. [while](https://github.com/aisolab/java101/wiki/03-3.-while)
     4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
 - Chapter04. 배열
-    1. [배열](https://github.com/aisolab/java101/wiki/04-1.-Array)
+    1. [배열](https://github.com/aisolab/java101/wiki/04-1.-%EB%B0%B0%EC%97%B4)
     2. [다중 배열](https://github.com/aisolab/java101/wiki/04-2.-Multi-Array)
 - Chapter05. 객체 만들기
     1. [클래스](https://github.com/aisolab/java101/wiki/05-1.-%ED%81%B4%EB%9E%98%EC%8A%A4)
