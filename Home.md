@@ -14,7 +14,7 @@ Welcome to the java101 wiki!
     4. [for](https://github.com/aisolab/java101/wiki/03-4.-for)
 - Chapter04. 배열
     1. [배열](https://github.com/aisolab/java101/wiki/04-1.-%EB%B0%B0%EC%97%B4)
-    2. [다중 배열](https://github.com/aisolab/java101/wiki/04-2.-Multi-Array)
+    2. [다중 배열](https://github.com/aisolab/java101/wiki/04-2.-%EB%8B%A4%EC%A4%91-%EB%B0%B0%EC%97%B4)
 - Chapter05. 객체 만들기
     1. [클래스](https://github.com/aisolab/java101/wiki/05-1.-%ED%81%B4%EB%9E%98%EC%8A%A4)
     2. [메소드]()
