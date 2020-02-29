@@ -22,5 +22,5 @@ Welcome to the java101 wiki!
 - Chapter06. 접근 제어자
     1. [접근 제어자](https://github.com/aisolab/java101/wiki/06-1.-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4%EC%9E%90)
     2. [메소드 오버로딩]()
-    3. [생성자]()
+    3. [생성자](https://github.com/aisolab/java101/wiki/06-3.-%EC%83%9D%EC%84%B1%EC%9E%90)
     4. [this](https://github.com/aisolab/java101/wiki/06-4.-this)
