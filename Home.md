@@ -20,7 +20,7 @@ Welcome to the java101 wiki!
     2. [메소드](https://github.com/aisolab/java101/wiki/05-2.-%EB%A9%94%EC%86%8C%EB%93%9C)
     3. [인스턴스](https://github.com/aisolab/java101/wiki/05-3.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4)
 - Chapter06. 접근 제어자
-    1. [접근 제어자]()
+    1. [접근 제어자](https://github.com/aisolab/java101/wiki/06-1.-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4%EC%9E%90)
     2. [메소드 오버로딩]()
     3. [생성자]()
     4. [this]()
