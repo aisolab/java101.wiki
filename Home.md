@@ -32,4 +32,4 @@
 4. [변수 안전하게 만들기 (final)](https://github.com/aisolab/java101/wiki/07-4.-%EB%B3%80%EC%88%98-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 5. [코드 안전하게 만들기 (try-catch 예외처리)]()
 6. [인스턴스 변수 vs 클래스 변수](https://github.com/aisolab/java101/wiki/07-6.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%B3%80%EC%88%98-vs-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%B3%80%EC%88%98)
-7. [인스턴스 메소드 vs 클래스 메소드]()
+7. [인스턴스 메소드 vs 클래스 메소드](https://github.com/aisolab/java101/wiki/07-7.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%A9%94%EC%86%8C%EB%93%9C-vs-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%A9%94%EC%86%8C%EB%93%9C)
