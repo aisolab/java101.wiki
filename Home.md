@@ -28,7 +28,7 @@
 ### Chapter07. 자바, 더 정확하게!
 1. [기본형 vs 참조형](https://github.com/aisolab/java101/wiki/07-1.-%EA%B8%B0%EB%B3%B8%ED%98%95-vs-%EC%B0%B8%EC%A1%B0%ED%98%95)
 2. [null](https://github.com/aisolab/java101/wiki/07-2.-null)
-3. [숏서킷 연산 (Short-Circuit Evaluation)]()
+3. [숏서킷 연산 (Short-Circuit Evaluation)](https://github.com/aisolab/java101/wiki/07-3.-%EC%88%8F%EC%84%9C%ED%82%A8-%EC%97%B0%EC%82%B0)
 4. [변수 안전하게 만들기 (final)]()
 5. [코드 안전하게 만들기 (try-catch 예외처리)]()
 6. [인스턴스 변수 vs 클래스 변수]()
