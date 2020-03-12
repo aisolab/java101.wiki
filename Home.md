@@ -37,5 +37,5 @@
 1. [String 클래스](https://github.com/aisolab/java101/wiki/08-1.-String-%ED%81%B4%EB%9E%98%EC%8A%A4)
 2. [숫자 도구](https://github.com/aisolab/java101/wiki/08-2.-%EC%88%AB%EC%9E%90%EB%8F%84%EA%B5%AC)
 3. [Wrapper Class (deprecated)]()
-4. [ArrayList]()
+4. [ArrayList](https://github.com/aisolab/java101/wiki/08-4.-ArrayList)
 5. [HashMap](https://github.com/aisolab/java101/wiki/08-5.-HashMap)
