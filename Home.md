@@ -34,7 +34,7 @@
 6. [인스턴스 변수 vs 클래스 변수](https://github.com/aisolab/java101/wiki/07-6.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%B3%80%EC%88%98-vs-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%B3%80%EC%88%98)
 7. [인스턴스 메소드 vs 클래스 메소드](https://github.com/aisolab/java101/wiki/07-7.-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%A9%94%EC%86%8C%EB%93%9C-vs-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%A9%94%EC%86%8C%EB%93%9C)
 ### Chapter08. 자바, 더 간편하게!
-1. [String 클래스]()
+1. [String 클래스](https://github.com/aisolab/java101/wiki/08-1.-String-%ED%81%B4%EB%9E%98%EC%8A%A4)
 2. [숫자 도구]()
 3. [Wrapper Class]()
 4. [ArrayList]()
