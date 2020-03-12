@@ -36,6 +36,6 @@
 ### Chapter08. 자바, 더 간편하게!
 1. [String 클래스](https://github.com/aisolab/java101/wiki/08-1.-String-%ED%81%B4%EB%9E%98%EC%8A%A4)
 2. [숫자 도구]()
-3. [Wrapper Class]()
+3. [Wrapper Class (deprecated)]()
 4. [ArrayList]()
 5. [HashMap]()
