@@ -41,6 +41,6 @@
 5. [HashMap](https://github.com/aisolab/java101/wiki/08-5.-HashMap)
 ### Chapter09. 상속
 1. [상속](https://github.com/aisolab/java101/wiki/09-1.-%EC%83%81%EC%86%8D)
-2. [super]()
+2. [super](https://github.com/aisolab/java101/wiki/09-1.-%EC%83%81%EC%86%8D)
 3. [protected 접근 제어자](https://github.com/aisolab/java101/wiki/09-3.-protected-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4%EC%9E%90)
 4. [객체를 위한 클래스 (Object class)]()
