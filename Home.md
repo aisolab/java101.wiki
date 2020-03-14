@@ -40,7 +40,7 @@
 4. [ArrayList](https://github.com/aisolab/java101/wiki/08-4.-ArrayList)
 5. [HashMap](https://github.com/aisolab/java101/wiki/08-5.-HashMap)
 ### Chapter09. 상속
-1. [상속]()
+1. [상속](https://github.com/aisolab/java101/wiki/09-1.-%EC%83%81%EC%86%8D)
 2. [super]()
 3. [protected 접근 제어자]()
 4. [객체를 위한 클래스 (Object class)]()
