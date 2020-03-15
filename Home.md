@@ -46,7 +46,7 @@
 4. [객체를 위한 클래스 (Object class)](https://github.com/aisolab/java101/wiki/09-4.-%EA%B0%9D%EC%B2%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%81%B4%EB%9E%98%EC%8A%A4-(Object-class))
 ### Chapter10. 캐스팅과 제네릭
 1. [캐스팅](https://github.com/aisolab/java101/wiki/10-1.-%EC%BA%90%EC%8A%A4%ED%8C%85-(reference-type))
-2. [제네릭]()
+2. [제네릭](https://github.com/aisolab/java101/wiki/10-2.-%EC%A0%9C%EB%84%A4%EB%A6%AD)
 3. [제네릭 extends]()
 ### Chapter11. 인터페이스와 추상 클래스
 1. [인터페이스]()
