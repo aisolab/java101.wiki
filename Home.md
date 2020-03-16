@@ -49,7 +49,7 @@
 2. [제네릭](https://github.com/aisolab/java101/wiki/10-2.-%EC%A0%9C%EB%84%A4%EB%A6%AD)
 3. [제네릭 extends](https://github.com/aisolab/java101/wiki/10-3.-%EC%A0%9C%EB%84%A4%EB%A6%AD-extends)
 ### Chapter11. 인터페이스와 추상 클래스
-1. [인터페이스]()
+1. [인터페이스](https://github.com/aisolab/java101/wiki/11-1.-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 2. [추상 클래스]()
 3. [익명 클래스]()
 4. [Comparable 인터페이스]()
