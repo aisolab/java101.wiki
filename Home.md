@@ -1,4 +1,7 @@
 # 자바기초
+codeit의 자바기초 강의를 위키형식으로 정리, ref는 같이보면 좋음.
+
+ref: http://tcpschool.com/java/intro
 ## 자바 왕기초
 ### Chapter01. Hello, Java!
 1. [자바와 객체지향](https://github.com/aisolab/java101/wiki/01-1.-%EC%9E%90%EB%B0%94%EC%99%80-%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5)
