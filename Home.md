@@ -1,5 +1,6 @@
 # 자바기초
-codeit의 자바기초 강의를 위키형식으로 정리, ref는 같이보면 좋음.
+- java 11 기준으로 정리
+- codeit의 자바기초 강의를 위키형식으로 정리, ref는 같이보면 좋음.
 
 ref: http://tcpschool.com/java/intro
 ## 자바 왕기초
